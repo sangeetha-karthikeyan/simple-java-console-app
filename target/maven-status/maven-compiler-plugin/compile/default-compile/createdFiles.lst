@@ -1,0 +1,4 @@
+com\console\MessageServer.class
+com\console\App.class
+com\console\MessageServer$ClientHandler.class
+com\console\MessageClient.class
